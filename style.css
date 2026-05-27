@@ -1,20 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Rubik:wght@400;500;700&display=swap');
 
 :root {
-    --bg-dark: #070b19;
-    --bg-card: rgba(15, 23, 42, 0.65);
-    --border-color: rgba(99, 102, 241, 0.25);
-    --border-glow: rgba(99, 102, 241, 0.5);
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --primary: #6366f1;
-    --primary-hover: #4f46e5;
-    --secondary: #ec4899;
-    --success: #10b981;
-    --warning: #f59e0b;
-    --danger: #ef4444;
-    --info: #06b6d4;
-    --gold: #fbbf24;
+    --bg-dark: #f8fafc;
+    --bg-card: rgba(255, 255, 255, 0.75);
+    --border-color: rgba(99, 102, 241, 0.15);
+    --border-glow: rgba(99, 102, 241, 0.35);
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --secondary: #db2777;
+    --success: #059669;
+    --warning: #d97706;
+    --danger: #dc2626;
+    --info: #0891b2;
+    --gold: #d97706;
     --font-main: 'Assistant', sans-serif;
     --font-heading: 'Rubik', sans-serif;
 }
@@ -28,9 +28,9 @@
 body {
     background-color: var(--bg-dark);
     background-image: 
-        radial-gradient(at 10% 20%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
-        radial-gradient(at 90% 80%, rgba(236, 72, 153, 0.1) 0px, transparent 50%),
-        radial-gradient(at 50% 50%, rgba(6, 182, 212, 0.08) 0px, transparent 50%);
+        radial-gradient(at 10% 20%, rgba(99, 102, 241, 0.08) 0px, transparent 50%),
+        radial-gradient(at 90% 80%, rgba(236, 72, 153, 0.06) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(6, 182, 212, 0.06) 0px, transparent 50%);
     background-attachment: fixed;
     color: var(--text-main);
     font-family: var(--font-main);
@@ -47,7 +47,7 @@ body {
     -webkit-backdrop-filter: blur(16px);
     border: 1px solid var(--border-color);
     border-radius: 20px;
-    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    box-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.08);
 }
 
 .glow-card {
@@ -56,7 +56,7 @@ body {
 
 .glow-card:hover {
     border-color: var(--border-glow);
-    box-shadow: 0 0 25px rgba(99, 102, 241, 0.35);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.15);
     transform: translateY(-4px);
 }
 
@@ -67,7 +67,7 @@ header {
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid var(--border-color);
-    background: rgba(7, 11, 25, 0.8);
+    background: rgba(255, 255, 255, 0.85);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -82,7 +82,7 @@ header {
 
 .logo-icon {
     font-size: 2.2rem;
-    filter: drop-shadow(0 0 8px var(--primary));
+    filter: drop-shadow(0 0 4px var(--primary));
     animation: pulse 2s infinite;
 }
 
@@ -90,7 +90,7 @@ header {
     font-family: var(--font-heading);
     font-size: 1.6rem;
     font-weight: 700;
-    background: linear-gradient(135deg, #a5b4fc, #ec4899);
+    background: linear-gradient(135deg, #4f46e5, #db2777);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -107,7 +107,7 @@ header {
 }
 
 .hud-item {
-    background: rgba(30, 41, 59, 0.7);
+    background: rgba(255, 255, 255, 0.9);
     padding: 8px 16px;
     border-radius: 30px;
     border: 1px solid var(--border-color);
@@ -115,6 +115,7 @@ header {
     align-items: center;
     gap: 8px;
     font-weight: 600;
+    color: var(--text-main);
 }
 
 .hud-item i {
@@ -159,7 +160,7 @@ main {
     font-family: var(--font-heading);
     font-size: 2.2rem;
     margin-bottom: 10px;
-    background: linear-gradient(135deg, #fff, #94a3b8);
+    background: linear-gradient(135deg, #0f172a, #475569);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -182,11 +183,11 @@ main {
 
 .input-group input[type="text"] {
     width: 100%;
-    background: rgba(15, 23, 42, 0.6);
+    background: rgba(255, 255, 255, 0.9);
     border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 14px 20px;
-    color: white;
+    color: var(--text-main);
     font-size: 1.1rem;
     font-family: var(--font-main);
     transition: all 0.3s;
@@ -195,7 +196,7 @@ main {
 .input-group input[type="text"]:focus {
     outline: none;
     border-color: var(--primary);
-    box-shadow: 0 0 12px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 0 12px rgba(99, 102, 241, 0.2);
 }
 
 .avatar-grid {
@@ -206,24 +207,25 @@ main {
 }
 
 .avatar-card {
-    background: rgba(15, 23, 42, 0.4);
+    background: rgba(255, 255, 255, 0.5);
     border: 2px solid transparent;
     border-radius: 16px;
     padding: 15px;
     text-align: center;
     cursor: pointer;
     transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
 }
 
 .avatar-card:hover {
-    background: rgba(15, 23, 42, 0.8);
-    border-color: rgba(99, 102, 241, 0.3);
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(99, 102, 241, 0.4);
 }
 
 .avatar-card.selected {
-    background: rgba(99, 102, 241, 0.15);
+    background: rgba(99, 102, 241, 0.08);
     border-color: var(--primary);
-    box-shadow: 0 0 15px rgba(99, 102, 241, 0.25);
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.15);
 }
 
 .avatar-emoji {
@@ -258,12 +260,12 @@ main {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25);
 }
 
 .btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
 }
 
 .btn:active {
@@ -271,15 +273,16 @@ main {
 }
 
 .btn-secondary {
-    background: rgba(30, 41, 59, 0.7);
+    background: rgba(255, 255, 255, 0.8);
     border: 1px solid var(--border-color);
+    color: var(--text-main);
     box-shadow: none;
 }
 
 .btn-secondary:hover {
-    background: rgba(30, 41, 59, 1);
+    background: #fff;
     border-color: var(--primary);
-    box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.08);
 }
 
 .intro-illustration {
@@ -290,8 +293,8 @@ main {
     max-width: 100%;
     height: auto;
     border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+    border: 1px solid var(--border-color);
 }
 
 /* Stage Layouts */
@@ -304,7 +307,7 @@ main {
     font-family: var(--font-heading);
     font-size: 2.2rem;
     margin-bottom: 15px;
-    color: white;
+    color: var(--text-main);
     border-bottom: 2px solid var(--border-color);
     padding-bottom: 15px;
     display: flex;
@@ -317,6 +320,7 @@ main {
     background: var(--primary);
     padding: 4px 12px;
     border-radius: 20px;
+    color: white;
 }
 
 /* Stage 1: The Macro Academy Tabs */
@@ -329,7 +333,7 @@ main {
 }
 
 .tab-btn {
-    background: rgba(30, 41, 59, 0.5);
+    background: rgba(255, 255, 255, 0.6);
     border: 1px solid var(--border-color);
     color: var(--text-muted);
     padding: 12px 24px;
@@ -342,7 +346,7 @@ main {
 }
 
 .tab-btn:hover {
-    color: white;
+    color: var(--text-main);
     border-color: var(--primary);
 }
 
@@ -350,7 +354,7 @@ main {
     background: var(--primary);
     color: white;
     border-color: var(--primary);
-    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
 }
 
 .tab-content {
@@ -384,11 +388,11 @@ main {
 .learn-text p {
     font-size: 1.1rem;
     margin-bottom: 20px;
-    color: #e2e8f0;
+    color: #334155;
 }
 
 .example-box {
-    background: rgba(245, 158, 11, 0.1);
+    background: rgba(217, 119, 6, 0.05);
     border-right: 4px solid var(--warning);
     padding: 20px;
     border-radius: 8px;
@@ -406,12 +410,12 @@ main {
     width: 100%;
     border-radius: 16px;
     border: 1px solid var(--border-color);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
 }
 
 /* Interactive Flowcharts in stage 1 */
 .flowchart-wrapper {
-    background: rgba(15, 23, 42, 0.4);
+    background: rgba(255, 255, 255, 0.4);
     border: 1px solid var(--border-color);
     border-radius: 16px;
     padding: 30px;
@@ -444,7 +448,7 @@ main {
 }
 
 .flow-node {
-    background: rgba(30, 41, 59, 0.8);
+    background: rgba(255, 255, 255, 0.85);
     border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 15px 20px;
@@ -517,7 +521,7 @@ main {
     width: 100%;
     height: 10px;
     border-radius: 5px;
-    background: #1e293b;
+    background: #cbd5e1;
     outline: none;
     transition: background .2s;
 }
@@ -530,7 +534,7 @@ main {
     border-radius: 50%;
     background: var(--primary);
     cursor: pointer;
-    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.25);
     transition: transform 0.2s;
 }
 
@@ -555,11 +559,11 @@ main {
 }
 
 .metric-bar-bg {
-    background: #1e293b;
+    background: #e2e8f0;
     height: 16px;
     border-radius: 8px;
     overflow: hidden;
-    border: 1px solid rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,0,0,0.05);
 }
 
 .metric-bar-fill {
@@ -581,7 +585,7 @@ main {
 }
 
 .sim-event-card {
-    background: rgba(30, 41, 59, 0.6);
+    background: rgba(255, 255, 255, 0.95);
     border: 1px solid var(--warning);
     border-radius: 16px;
     padding: 25px;
@@ -590,6 +594,8 @@ main {
     align-items: center;
     gap: 20px;
     animation: bounceIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    color: var(--text-main);
 }
 
 @media (max-width: 768px) {
@@ -608,7 +614,7 @@ main {
 
 /* Stage 3: Monetary Committee */
 .committee-wrapper {
-    background: rgba(15, 23, 42, 0.5);
+    background: rgba(255, 255, 255, 0.5);
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 40px;
@@ -628,17 +634,19 @@ main {
 }
 
 .committee-member {
-    background: rgba(30, 41, 59, 0.6);
+    background: rgba(255, 255, 255, 0.85);
     border: 1px solid var(--border-color);
     border-radius: 16px;
     padding: 20px;
     text-align: center;
     transition: all 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    color: var(--text-main);
 }
 
 .committee-member.active-speaker {
     border-color: var(--info);
-    box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.15);
 }
 
 .member-avatar {
@@ -661,23 +669,26 @@ main {
 
 .member-speech {
     font-size: 0.9rem;
-    background: rgba(15, 23, 42, 0.8);
+    background: rgba(255, 255, 255, 0.95);
     padding: 10px;
     border-radius: 8px;
     min-height: 60px;
     display: flex;
     align-items: center;
     justify-content: center;
+    color: #334155;
+    border: 1px solid var(--border-color);
 }
 
 .committee-vote-panel {
-    background: rgba(30, 41, 59, 0.8);
+    background: rgba(255, 255, 255, 0.9);
     border: 2px solid var(--border-color);
     border-radius: 16px;
     padding: 35px;
     text-align: center;
     max-width: 600px;
     margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
 
 .vote-tally {
@@ -695,13 +706,13 @@ main {
 }
 
 .tally-up {
-    background: rgba(16, 185, 129, 0.15);
+    background: rgba(5, 150, 105, 0.08);
     border: 1px solid var(--success);
     color: var(--success);
 }
 
 .tally-down {
-    background: rgba(239, 68, 68, 0.15);
+    background: rgba(220, 38, 38, 0.08);
     border: 1px solid var(--danger);
     color: var(--danger);
 }
@@ -724,13 +735,14 @@ main {
     text-align: center;
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background: rgba(255, 255, 255, 0.7);
 }
 
 .tool-icon {
     font-size: 4rem;
     margin-bottom: 15px;
     display: block;
-    filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.3));
+    filter: drop-shadow(0 0 5px rgba(99, 102, 241, 0.15));
 }
 
 .tool-card h4 {
@@ -742,8 +754,8 @@ main {
 
 .tool-card.active-tool {
     border-color: var(--success);
-    box-shadow: 0 0 25px rgba(16, 185, 129, 0.3);
-    background: rgba(16, 185, 129, 0.05);
+    box-shadow: 0 0 25px rgba(5, 150, 105, 0.15);
+    background: rgba(5, 150, 105, 0.05);
 }
 
 /* Quiz Interface */
@@ -768,7 +780,7 @@ main {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: #1e293b;
+    background: #cbd5e1;
     border: 1px solid var(--border-color);
 }
 
@@ -788,6 +800,8 @@ main {
 .quiz-question-card {
     padding: 40px;
     margin-bottom: 25px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
 }
 
 .question-text {
@@ -804,7 +818,7 @@ main {
 }
 
 .option-btn {
-    background: rgba(15, 23, 42, 0.5);
+    background: rgba(255, 255, 255, 0.8);
     border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 16px 24px;
@@ -817,27 +831,28 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
 }
 
 .option-btn:hover {
-    background: rgba(30, 41, 59, 0.8);
+    background: rgba(255, 255, 255, 1);
     border-color: var(--primary);
 }
 
 .option-btn.correct {
-    background: rgba(16, 185, 129, 0.2);
+    background: rgba(5, 150, 105, 0.12);
     border-color: var(--success);
-    color: #a7f3d0;
+    color: #065f46;
 }
 
 .option-btn.incorrect {
-    background: rgba(239, 68, 68, 0.2);
+    background: rgba(220, 38, 38, 0.12);
     border-color: var(--danger);
-    color: #fca5a5;
+    color: #991b1b;
 }
 
 .option-badge {
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.05);
     border-radius: 50%;
     width: 28px;
     height: 28px;
@@ -857,19 +872,19 @@ main {
 }
 
 .feedback-card.correct-feedback {
-    background: rgba(16, 185, 129, 0.1);
+    background: rgba(5, 150, 105, 0.08);
     border-right: 4px solid var(--success);
 }
 
 .feedback-card.incorrect-feedback {
-    background: rgba(239, 68, 68, 0.1);
+    background: rgba(220, 38, 38, 0.08);
     border-right: 4px solid var(--danger);
 }
 
 .hint-box {
     margin-top: 15px;
     padding: 12px 20px;
-    background: rgba(245, 158, 11, 0.08);
+    background: rgba(217, 119, 6, 0.05);
     border-radius: 8px;
     border-right: 3px solid var(--warning);
     font-size: 0.95rem;
@@ -882,33 +897,33 @@ main {
 }
 
 .certificate-frame {
-    background: #0d1527;
-    border: 15px solid #1a2942;
-    outline: 3px double var(--gold);
+    background: #fffefb;
+    border: 15px solid #d4af37;
+    outline: 3px double #b8860b;
     outline-offset: -10px;
     border-radius: 10px;
     max-width: 800px;
     margin: 40px auto;
     padding: 50px 30px;
     position: relative;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
     background-image: 
-        radial-gradient(ellipse at center, rgba(251, 191, 36, 0.05) 0%, transparent 70%);
+        radial-gradient(ellipse at center, rgba(217, 119, 6, 0.03) 0%, transparent 70%);
+    color: #2c3e50;
 }
 
 .cert-logo {
     font-size: 3.5rem;
-    filter: drop-shadow(0 0 10px var(--gold));
+    filter: drop-shadow(0 0 5px rgba(217, 119, 6, 0.3));
     margin-bottom: 20px;
 }
 
 .certificate-frame h2 {
     font-family: var(--font-heading);
     font-size: 2.5rem;
-    color: var(--gold);
+    color: #b8860b;
     margin-bottom: 5px;
     letter-spacing: 2px;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
 }
 
 .cert-sub {
@@ -929,9 +944,9 @@ main {
     font-family: var(--font-heading);
     font-size: 2.8rem;
     font-weight: 800;
-    color: white;
+    color: #111827;
     text-decoration: underline;
-    text-decoration-color: var(--gold);
+    text-decoration-color: #d4af37;
     text-underline-offset: 8px;
     margin-bottom: 20px;
 }
@@ -940,7 +955,7 @@ main {
     font-size: 1.3rem;
     max-width: 600px;
     margin: 20px auto 40px auto;
-    color: #e2e8f0;
+    color: #374151;
     line-height: 1.8;
 }
 
@@ -948,7 +963,7 @@ main {
     display: flex;
     justify-content: space-around;
     margin-top: 50px;
-    border-top: 1px dashed rgba(255,255,255,0.1);
+    border-top: 1px dashed rgba(0, 0, 0, 0.15);
     padding-top: 30px;
 }
 
@@ -1004,7 +1019,7 @@ main {
     border-radius: 12px;
     display: inline-block;
     padding: 10px;
-    box-shadow: 0 0 30px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 8px 30px rgba(99, 102, 241, 0.15);
     position: relative;
     margin: 20px 0;
 }
@@ -1021,10 +1036,11 @@ main {
     font-family: var(--font-heading);
     font-size: 1.2rem;
     margin-top: 15px;
-    background: rgba(15, 23, 42, 0.6);
+    background: rgba(255, 255, 255, 0.8);
     padding: 12px;
     border-radius: 10px;
     border: 1px solid var(--border-color);
+    color: var(--text-main);
 }
 
 .pacman-controls-hint {
